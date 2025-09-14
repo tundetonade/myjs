@@ -1,0 +1,53 @@
+.logo {
+    height: 100px;width: 100px;
+    float: left;
+}
+
+/*styling the header */
+header {
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    color: rgb(88, 6, 6);
+   
+    align-content: center;
+    text-align: center;
+}
+header p{
+      font-family:Arial, Helvetica, sans-serif;
+    color: rgb(192, 5, 5);  
+    padding: 10px;
+    text-align: center;
+}
+
+/*styling the navigation */
+nav {
+    background-color: rgb(189, 13, 13);
+    color:white;
+    float: left;
+    height: 100vw;
+    
+}
+nav a{
+    text-decoration: none;
+    color:white;
+}
+nav li {
+padding: 15px;
+border-bottom: 2px solid white;
+list-style-type: none;
+}
+
+/* styling the main body*/
+
+div {
+    
+    background-color: bisque;
+    padding: 10px;
+    text-align: center;
+    border: 2px solid white;
+    margin: 10px;
+
+}
+main div h2 {
+    font-size: 15px;
+    font-family: Arial, Helvetica, sans-serif;
+}
