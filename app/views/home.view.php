@@ -23,7 +23,7 @@
             </div>
             
         </main>
-        <script src="<?=ROOT?>/assets/js/script.js" defer></script>
+        <script src="<?=ROOT?>/assets/js/script.js"></script>
          
     </body>
 </html>
