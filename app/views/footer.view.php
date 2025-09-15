@@ -2,12 +2,12 @@
 
 	<div class="class_1" >
 		<div class="class_27" >
-			<img src="<?=ROOT?>/assets/images/vendor-5.jpg" class="class_3" >
+			<img src="<?=ROOT?>/assets/images/jslogo3.webp" style="width:50px;height:50px;" class="class_3" >
 			<h1 class="class_16"  >
-				My Video Website
+				My Javascript Website
 			</h1>
 			<div class="class_28"  >
-				Copyright 2023. All rights reserved
+				Copyright 2025. All rights reserved
 			</div>
 		</div>
 		<div class="class_29" >
